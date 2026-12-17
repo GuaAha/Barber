@@ -1,0 +1,4 @@
+interface:
+  display_name: "Barber"
+  short_description: "先看发型集合图，再按编号或自带参考图，给同一人批量试发型"
+  default_prompt: "用 $barber 展示现有发型编号和集合图，我可以按编号选款，或上传自己的发型参考图。"

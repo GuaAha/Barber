@@ -1,0 +1,161 @@
+{
+  "styles": [
+    {
+      "id": "B001",
+      "name": "前刺",
+      "source": "前刺.png",
+      "sha256": "95095bffc506f1b107c676911b092c6f99f076a5af393dc4aaa52ea182f59fcc",
+      "file": "assets/styles/B001.png"
+    },
+    {
+      "id": "B002",
+      "name": "美式前刺",
+      "source": "美式前刺.png",
+      "sha256": "71bd870906d1c06147ee312bd90eb2f5a6895b543922b9444561d682fab73ef7",
+      "file": "assets/styles/B002.png"
+    },
+    {
+      "id": "B003",
+      "name": "龙鳞前刺",
+      "source": "龙鳞前刺.png",
+      "sha256": "3b282e4a4d831e5d6f71f095e640a31a93632dbf61b59a0a8a9b510027caf585",
+      "file": "assets/styles/B003.png"
+    },
+    {
+      "id": "B004",
+      "name": "凌乱短刺",
+      "source": "凌乱短刺.png",
+      "sha256": "10484d28314f430733224201ffd261c37f8d6393d930240e7b2c5f760071f47e",
+      "file": "assets/styles/B004.png"
+    },
+    {
+      "id": "B005",
+      "name": "纹理抓刺",
+      "source": "纹理抓刺.png",
+      "sha256": "d76a20292cc81aa191ec428ad2df2f6b131c3b6381d85d3eb20d01b5cfa82866",
+      "file": "assets/styles/B005.png"
+    },
+    {
+      "id": "B006",
+      "name": "龙脊抓刺",
+      "source": "龙脊抓刺.png",
+      "sha256": "84fa7a75c7b84292563ff32c949011f7d1b733d1a0d1c438a79b2e38e143730f",
+      "file": "assets/styles/B006.png"
+    },
+    {
+      "id": "B007",
+      "name": "爆刺碎盖",
+      "source": "爆刺碎盖.png",
+      "sha256": "7b2f35dc1c3ac6890a34aab3f432299a21dd68ecbd59826dbf77a7a56b2dbd71",
+      "file": "assets/styles/B007.png"
+    },
+    {
+      "id": "B008",
+      "name": "短侧纹理碎盖",
+      "source": "短侧纹理碎盖.png",
+      "sha256": "3c48c7a0a103af5746de8cc968c8d71d89c92b89ba9e3b47d009cffc66ce29db",
+      "file": "assets/styles/B008.png"
+    },
+    {
+      "id": "B009",
+      "name": "微分碎盖",
+      "source": "微分碎盖.png",
+      "sha256": "6a79f7a75ed85e22ccf3920b651d104f608762d47d19f9669697c6a267ca9967",
+      "file": "assets/styles/B009.png"
+    },
+    {
+      "id": "B010",
+      "name": "中分幕帘短发",
+      "source": "中分幕帘短发.png",
+      "sha256": "2983af955f14616bbc82bd15092be7637af8171eab586e1451d7ab9c187a0fef",
+      "file": "assets/styles/B010.png"
+    },
+    {
+      "id": "B011",
+      "name": "蓬松中分纹理卷",
+      "source": "蓬松中分纹理卷.png",
+      "sha256": "1f74077094f74a79a8262c50b3c9818563bd41e29d7c83c17dc5b1aa397b2ac5",
+      "file": "assets/styles/B011.png"
+    },
+    {
+      "id": "B012",
+      "name": "三七侧分",
+      "source": "三七侧分.png",
+      "sha256": "6acde1fdbea26ac69630b45fb125a4dd9379ff62a92ac84e5875a6ff3510ad85",
+      "file": "assets/styles/B012.png"
+    },
+    {
+      "id": "B013",
+      "name": "港风背头",
+      "source": "港风背头.png",
+      "sha256": "cd3a938e73c3b61734dc1cd94f5951415ade05074cacc75ea15650a651fe3f1f",
+      "file": "assets/styles/B013.png"
+    },
+    {
+      "id": "B014",
+      "name": "短侧偏分侧背",
+      "source": "短侧偏分侧背.png",
+      "sha256": "d1da8876a9f3d0cf79e29ddf09f5b7040b90af76a7b103169fa448676577afbd",
+      "file": "assets/styles/B014.png"
+    },
+    {
+      "id": "B015",
+      "name": "自然纹理背头",
+      "source": "自然纹理背头.png",
+      "sha256": "3f97451011de83eef8162d7ff19d05688b2292632ffae8a81367879c210911c0",
+      "file": "assets/styles/B015.png"
+    },
+    {
+      "id": "B016",
+      "name": "松散波纹背头",
+      "source": "松散波纹背头.png",
+      "sha256": "a3f8fa93e9e97237dc8ab390feb2d189241387963282c29459436eb55a83bb8b",
+      "file": "assets/styles/B016.png"
+    },
+    {
+      "id": "B017",
+      "name": "龙须背头",
+      "source": "龙须背头.png",
+      "sha256": "af8820c284dd4fa5af254a1661d2c88997424404c57bcead01bcb6b3e875d325",
+      "file": "assets/styles/B017.png"
+    },
+    {
+      "id": "B018",
+      "name": "龙须侧背",
+      "source": "龙须侧背.png",
+      "sha256": "2e74e4550fcf8644a76eaa3880f99256bc020f8caae3f9479de89d5b3b6c09cb",
+      "file": "assets/styles/B018.png"
+    },
+    {
+      "id": "B019",
+      "name": "祥云飞龙",
+      "source": "祥云飞龙.png",
+      "sha256": "b9fd9bd74f2f482f464a608ac580663bf2acf5b5617b19ef2ac4de0f4fecabcb",
+      "file": "assets/styles/B019.png"
+    },
+    {
+      "id": "B020",
+      "name": "微分碎束狼尾",
+      "source": "微分碎束狼尾.png",
+      "sha256": "2f7f19727a9c7a5c1157f18d52531ad1f099f26b32fa7be630e4dcf23e1d8384",
+      "file": "assets/styles/B020.png"
+    },
+    {
+      "id": "B021",
+      "name": "侧分狼尾背头",
+      "source": "侧分狼尾背头.png",
+      "sha256": "48dac1756fbe4bcb7acbe2fee5de417faa63e0e83b95dc8f8852fb83b53dfdcd",
+      "file": "assets/styles/B021.png"
+    },
+    {
+      "id": "B022",
+      "name": "中分狼尾长发",
+      "source": "中分狼尾长发.png",
+      "sha256": "5db4339f3f25387aabbb38a79d58a5d40fd50a679ac3a1c49d428234cc35bc46",
+      "file": "assets/styles/B022.png"
+    }
+  ],
+  "sheets": [
+    "assets/catalog-01.png"
+  ]
+}
