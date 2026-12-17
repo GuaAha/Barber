@@ -1,4 +1,12 @@
 interface:
   display_name: "Barber"
-  short_description: "先看发型集合图，再按编号或自带参考图，给同一人批量试发型"
-  default_prompt: "用 $barber 展示现有发型编号和集合图，我可以按编号选款，或上传自己的发型参考图。"
+  short_description: "按编号或参考图试发型，用 TapNow 的 Seedream 5.5 生成 4K 人像"
+  default_prompt: "用 $barber 展示发型集合图，检查 TapNow 连接并在需要时引导我安装 MCP，先不生成。"
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "tapnow"
+      description: "TapNow 发型生成，已连接的插件可直接使用。首次配置请按账户站点选择 MCP 地址。"
+      transport: "streamable_http"
+      url: "https://mcp.tapnow.ai/api/agent-gateway/mcp/general/mcp"
